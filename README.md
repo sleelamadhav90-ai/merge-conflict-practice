@@ -2,4 +2,4 @@
 
 # My Project
 
-This is a beginner project.
+This is an AI project.
