@@ -1,1 +1,3 @@
-This is a beginner project.
+# My Project
+
+This is a web development project.
