@@ -1,4 +1,4 @@
 # merge-conflict-practice
 
 # My Project
-This is a web development project.
+This is an AI and web development project.
