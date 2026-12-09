@@ -1,1 +1,1 @@
-# merge-conflict-practice
+This is a beginner project.
